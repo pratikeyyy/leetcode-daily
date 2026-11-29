@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-11-29
+- [2076. Process Restricted Friend Requests (Hard)](https://leetcode.com/problems/process-restricted-friend-requests/) — Accepted 49/49, 1424 ms — [solution](2026-11-29/2076-process-restricted-friend-requests.py) | [submission](https://leetcode.com/submissions/detail/2205549231/)
+- [13. Roman to Integer (Easy)](https://leetcode.com/problems/roman-to-integer/) — Accepted 3999/3999, 5 ms — [solution](2026-11-29/13-roman-to-integer.py) | [submission](https://leetcode.com/submissions/detail/2205550114/)
+
 ## 2026-11-28
 - [3947. Maximum Number of Items From Sale II (Medium)](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) — Accepted 875/875, 265 ms — [solution](2026-11-28/3947-maximum-number-of-items-from-sale-ii.py) | [submission](https://leetcode.com/submissions/detail/2204888944/)
 - [412. Fizz Buzz (Easy)](https://leetcode.com/problems/fizz-buzz/) — Accepted 8/8, 0 ms — [solution](2026-11-28/412-fizz-buzz.py) | [submission](https://leetcode.com/submissions/detail/2204889023/)
