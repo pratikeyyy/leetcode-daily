@@ -5,6 +5,7 @@ Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey
 ## 2026-11-30
 - [9. Palindrome Number (Easy)](https://leetcode.com/problems/palindrome-number/) — Accepted 11515/11515, 12 ms — [solution](2026-11-30/9-palindrome-number.py) | [submission](https://leetcode.com/submissions/detail/2206169366/)
 - [26. Remove Duplicates from Sorted Array (Easy)](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) — Accepted 362/362, 1 ms — [solution](2026-11-30/26-remove-duplicates-from-sorted-array.py) | [submission](https://leetcode.com/submissions/detail/2206170203/)
+- [3. Longest Substring Without Repeating Characters (Medium)](https://leetcode.com/problems/longest-substring-without-repeating-characters/) — Accepted 1036/1036 — [solution](2026-11-30/3-longest-substring-without-repeating-characters.py) | [submission](https://leetcode.com/submissions/detail/2206496767/)
 
 ## 2026-11-29
 - [2076. Process Restricted Friend Requests (Hard)](https://leetcode.com/problems/process-restricted-friend-requests/) — Accepted 49/49, 1424 ms — [solution](2026-11-29/2076-process-restricted-friend-requests.py) | [submission](https://leetcode.com/submissions/detail/2205549231/)
