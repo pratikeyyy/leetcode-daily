@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-11-30
+- [9. Palindrome Number (Easy)](https://leetcode.com/problems/palindrome-number/) — Accepted 11515/11515, 12 ms — [solution](2026-11-30/9-palindrome-number.py) | [submission](https://leetcode.com/submissions/detail/2206169366/)
+- [26. Remove Duplicates from Sorted Array (Easy)](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) — Accepted 362/362, 1 ms — [solution](2026-11-30/26-remove-duplicates-from-sorted-array.py) | [submission](https://leetcode.com/submissions/detail/2206170203/)
+
 ## 2026-11-29
 - [2076. Process Restricted Friend Requests (Hard)](https://leetcode.com/problems/process-restricted-friend-requests/) — Accepted 49/49, 1424 ms — [solution](2026-11-29/2076-process-restricted-friend-requests.py) | [submission](https://leetcode.com/submissions/detail/2205549231/)
 - [13. Roman to Integer (Easy)](https://leetcode.com/problems/roman-to-integer/) — Accepted 3999/3999, 5 ms — [solution](2026-11-29/13-roman-to-integer.py) | [submission](https://leetcode.com/submissions/detail/2205550114/)
