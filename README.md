@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-01
+- [1201. Ugly Number III (Medium)](https://leetcode.com/problems/ugly-number-iii/) — Accepted 53/53, 0 ms — [solution](2026-12-01/1201-ugly-number-iii.py) | [submission](https://leetcode.com/submissions/detail/2206857712/)
+- [88. Merge Sorted Array (Easy)](https://leetcode.com/problems/merge-sorted-array/) — Accepted 63/63, 0 ms — [solution](2026-12-01/88-merge-sorted-array.py) | [submission](https://leetcode.com/submissions/detail/2206857870/)
+
 ## 2026-11-30
 - [9. Palindrome Number (Easy)](https://leetcode.com/problems/palindrome-number/) — Accepted 11515/11515, 12 ms — [solution](2026-11-30/9-palindrome-number.py) | [submission](https://leetcode.com/submissions/detail/2206169366/)
 - [26. Remove Duplicates from Sorted Array (Easy)](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) — Accepted 362/362, 1 ms — [solution](2026-11-30/26-remove-duplicates-from-sorted-array.py) | [submission](https://leetcode.com/submissions/detail/2206170203/)
