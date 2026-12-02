@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-02
+- [1202. Smallest String With Swaps (Medium)](https://leetcode.com/problems/smallest-string-with-swaps/) — Accepted 36/36, 100 ms — [solution](2026-12-02/1202-smallest-string-with-swaps.py) | [submission](https://leetcode.com/submissions/detail/2207591866/)
+- [94. Binary Tree Inorder Traversal (Easy)](https://leetcode.com/problems/binary-tree-inorder-traversal/) — Accepted 71/71, 0 ms — [solution](2026-12-02/94-binary-tree-inorder-traversal.py) | [submission](https://leetcode.com/submissions/detail/2207592034/)
+
 ## 2026-12-01
 - [1201. Ugly Number III (Medium)](https://leetcode.com/problems/ugly-number-iii/) — Accepted 53/53, 0 ms — [solution](2026-12-01/1201-ugly-number-iii.py) | [submission](https://leetcode.com/submissions/detail/2206857712/)
 - [88. Merge Sorted Array (Easy)](https://leetcode.com/problems/merge-sorted-array/) — Accepted 63/63, 0 ms — [solution](2026-12-01/88-merge-sorted-array.py) | [submission](https://leetcode.com/submissions/detail/2206857870/)
