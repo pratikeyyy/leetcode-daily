@@ -5,6 +5,7 @@ Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey
 ## 2026-12-03
 - [100. Same Tree (Easy)](https://leetcode.com/problems/same-tree/) — Accepted 68/68, 0 ms — [solution](2026-12-03/100-same-tree.py) | [submission](https://leetcode.com/submissions/detail/2208326466/)
 - [101. Symmetric Tree (Easy)](https://leetcode.com/problems/symmetric-tree/) — Accepted 201/201, 1 ms — [solution](2026-12-03/101-symmetric-tree.py) | [submission](https://leetcode.com/submissions/detail/2208326712/)
+- [543. Diameter of Binary Tree (Easy)](https://leetcode.com/problems/diameter-of-binary-tree/) — Accepted 106/106, 5 ms — [solution](2026-12-03/543-diameter-of-binary-tree.py) | [submission](https://leetcode.com/submissions/detail/2208493516/)
 
 ## 2026-12-02
 - [1202. Smallest String With Swaps (Medium)](https://leetcode.com/problems/smallest-string-with-swaps/) — Accepted 36/36, 100 ms — [solution](2026-12-02/1202-smallest-string-with-swaps.py) | [submission](https://leetcode.com/submissions/detail/2207591866/)
