@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-04
+- [3884. First Matching Character From Both Ends (Easy)](https://leetcode.com/problems/first-matching-character-from-both-ends/) — Accepted 673/673, 0 ms — [solution](2026-12-04/3884-first-matching-character-from-both-ends.py) | [submission](https://leetcode.com/submissions/detail/2209026614/)
+- [268. Missing Number (Easy)](https://leetcode.com/problems/missing-number/) — Accepted 122/122, 0 ms — [solution](2026-12-04/268-missing-number.py) | [submission](https://leetcode.com/submissions/detail/2209026739/)
+
 ## 2026-12-03
 - [100. Same Tree (Easy)](https://leetcode.com/problems/same-tree/) — Accepted 68/68, 0 ms — [solution](2026-12-03/100-same-tree.py) | [submission](https://leetcode.com/submissions/detail/2208326466/)
 - [101. Symmetric Tree (Easy)](https://leetcode.com/problems/symmetric-tree/) — Accepted 201/201, 1 ms — [solution](2026-12-03/101-symmetric-tree.py) | [submission](https://leetcode.com/submissions/detail/2208326712/)
