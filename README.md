@@ -4,7 +4,8 @@ Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey
 
 ## 2026-12-05
 - [191. Number of 1 Bits (Easy)](https://leetcode.com/problems/number-of-1-bits/) — Accepted 598/598, 0 ms — [solution](2026-12-05/191-number-of-1-bits.py) | [submission](https://leetcode.com/submissions/detail/2209696082/)
-- [338. Counting Bits (Easy)](https://leetcode.com/problems/counting-bits/) — Accepted 15/15, 4 ms — [solution](2026-12-05/338-counting-bits.py) | [submission](https://leetcode.com/submissions/detail/2209696857/) (daily 3561 Cloudflare-blocked, 3 attempts)
+- [338. Counting Bits (Easy)](https://leetcode.com/problems/counting-bits/) — Accepted 15/15, 4 ms — [solution](2026-12-05/338-counting-bits.py) | [submission](https://leetcode.com/submissions/detail/2209696857/) (daily 3561 Cloudflare-blocked)
+- [190. Reverse Bits (Easy)](https://leetcode.com/problems/reverse-bits/) — Accepted 600/600, 0 ms — [solution](2026-12-05/190-reverse-bits.py) | [submission](https://leetcode.com/submissions/detail/2209852162/) (replacement for daily 3561, skipped after 6 Cloudflare-blocked attempts)
 
 ## 2026-12-04
 - [3884. First Matching Character From Both Ends (Easy)](https://leetcode.com/problems/first-matching-character-from-both-ends/) — Accepted 673/673, 0 ms — [solution](2026-12-04/3884-first-matching-character-from-both-ends.py) | [submission](https://leetcode.com/submissions/detail/2209026614/)
