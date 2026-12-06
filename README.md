@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-06
+- [2097. Valid Arrangement of Pairs (Hard)](https://leetcode.com/problems/valid-arrangement-of-pairs/) — Accepted 41/41, 409 ms — [solution](2026-12-06/2097-valid-arrangement-of-pairs.py) | [submission](https://leetcode.com/submissions/detail/2210501837/)
+- [350. Intersection of Two Arrays II (Easy)](https://leetcode.com/problems/intersection-of-two-arrays-ii/) — Accepted 61/61, 1 ms — [solution](2026-12-06/350-intersection-of-two-arrays-ii.py) | [submission](https://leetcode.com/submissions/detail/2210502218/)
+
 ## 2026-12-05
 - [191. Number of 1 Bits (Easy)](https://leetcode.com/problems/number-of-1-bits/) — Accepted 598/598, 0 ms — [solution](2026-12-05/191-number-of-1-bits.py) | [submission](https://leetcode.com/submissions/detail/2209696082/)
 - [338. Counting Bits (Easy)](https://leetcode.com/problems/counting-bits/) — Accepted 15/15, 4 ms — [solution](2026-12-05/338-counting-bits.py) | [submission](https://leetcode.com/submissions/detail/2209696857/) (daily 3561 Cloudflare-blocked)
