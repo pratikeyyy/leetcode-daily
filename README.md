@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-07
+- [2086. Minimum Number of Food Buckets to Feed the Hamsters (Medium)](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) — Accepted 208/208, 38 ms — [solution](2026-12-07/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) | [submission](https://leetcode.com/submissions/detail/2211156280/)
+- [14. Longest Common Prefix (Easy)](https://leetcode.com/problems/longest-common-prefix/) — Accepted 126/126, 0 ms — [solution](2026-12-07/14-longest-common-prefix.py) | [submission](https://leetcode.com/submissions/detail/2211156721/)
+
 ## 2026-12-06
 - [2097. Valid Arrangement of Pairs (Hard)](https://leetcode.com/problems/valid-arrangement-of-pairs/) — Accepted 41/41, 409 ms — [solution](2026-12-06/2097-valid-arrangement-of-pairs.py) | [submission](https://leetcode.com/submissions/detail/2210501837/)
 - [350. Intersection of Two Arrays II (Easy)](https://leetcode.com/problems/intersection-of-two-arrays-ii/) — Accepted 61/61, 1 ms — [solution](2026-12-06/350-intersection-of-two-arrays-ii.py) | [submission](https://leetcode.com/submissions/detail/2210502218/)
