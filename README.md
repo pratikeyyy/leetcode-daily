@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-08
+- [2256. Minimum Average Difference (Medium)](https://leetcode.com/problems/minimum-average-difference/) — Accepted 78/78, 125 ms — [solution](2026-12-08/2256-minimum-average-difference.py) | [submission](https://leetcode.com/submissions/detail/2211952492/)
+- [35. Search Insert Position (Easy)](https://leetcode.com/problems/search-insert-position/) — Accepted 68/68, 0 ms — [solution](2026-12-08/35-search-insert-position.py) | [submission](https://leetcode.com/submissions/detail/2211952869/)
+
 ## 2026-12-07
 - [2086. Minimum Number of Food Buckets to Feed the Hamsters (Medium)](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) — Accepted 208/208, 38 ms — [solution](2026-12-07/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py) | [submission](https://leetcode.com/submissions/detail/2211156280/)
 - [14. Longest Common Prefix (Easy)](https://leetcode.com/problems/longest-common-prefix/) — Accepted 126/126, 0 ms — [solution](2026-12-07/14-longest-common-prefix.py) | [submission](https://leetcode.com/submissions/detail/2211156721/)
