@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-09
+- [2301. Match Substring After Replacement (Hard)](https://leetcode.com/problems/match-substring-after-replacement/) — Accepted 117/117, 1039 ms — [solution](2026-12-09/2301-match-substring-after-replacement.py) | [submission](https://leetcode.com/submissions/detail/2212797457/)
+- [977. Squares of a Sorted Array (Easy)](https://leetcode.com/problems/squares-of-a-sorted-array/) — Accepted 137/137, 10 ms — [solution](2026-12-09/977-squares-of-a-sorted-array.py) | [submission](https://leetcode.com/submissions/detail/2212797543/)
+
 ## 2026-12-08
 - [2256. Minimum Average Difference (Medium)](https://leetcode.com/problems/minimum-average-difference/) — Accepted 78/78, 125 ms — [solution](2026-12-08/2256-minimum-average-difference.py) | [submission](https://leetcode.com/submissions/detail/2211952492/)
 - [35. Search Insert Position (Easy)](https://leetcode.com/problems/search-insert-position/) — Accepted 68/68, 0 ms — [solution](2026-12-08/35-search-insert-position.py) | [submission](https://leetcode.com/submissions/detail/2211952869/)
