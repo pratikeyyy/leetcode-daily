@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-10
+- [2295. Replace Elements in an Array (Medium)](https://leetcode.com/problems/replace-elements-in-an-array/) — Accepted 80/80, 61 ms — [solution](2026-12-10/2295-replace-elements-in-an-array.py) | [submission](https://leetcode.com/submissions/detail/2213589410/)
+- [704. Binary Search (Easy)](https://leetcode.com/problems/binary-search/) — Accepted 47/47, 0 ms — [solution](2026-12-10/704-binary-search.py) | [submission](https://leetcode.com/submissions/detail/2213589609/)
+
 ## 2026-12-09
 - [2301. Match Substring After Replacement (Hard)](https://leetcode.com/problems/match-substring-after-replacement/) — Accepted 117/117, 1039 ms — [solution](2026-12-09/2301-match-substring-after-replacement.py) | [submission](https://leetcode.com/submissions/detail/2212797457/)
 - [977. Squares of a Sorted Array (Easy)](https://leetcode.com/problems/squares-of-a-sorted-array/) — Accepted 137/137, 10 ms — [solution](2026-12-09/977-squares-of-a-sorted-array.py) | [submission](https://leetcode.com/submissions/detail/2212797543/)
