@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-12
+- [3732. Maximum Product of Three Elements After One Replacement (Medium)](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) — Accepted 821/821, 36 ms — [solution](2026-12-12/3732-maximum-product-of-three-elements-after-one-replacement.py) | [submission](https://leetcode.com/submissions/detail/2215108899/)
+- [1768. Merge Strings Alternately (Easy)](https://leetcode.com/problems/merge-strings-alternately/) — Accepted 108/108, 45 ms — [solution](2026-12-12/1768-merge-strings-alternately.py) | [submission](https://leetcode.com/submissions/detail/2215109115/)
+
 ## 2026-12-11
 - [3983. Subsequence After One Replacement (Medium)](https://leetcode.com/problems/subsequence-after-one-replacement/) — Accepted 1000/1000, 237 ms — [solution](2026-12-11/3983-subsequence-after-one-replacement.py) | [submission](https://leetcode.com/submissions/detail/2214375410/)
 - [66. Plus One (Easy)](https://leetcode.com/problems/plus-one/) — Accepted 115/115, 0 ms — [solution](2026-12-11/66-plus-one.py) | [submission](https://leetcode.com/submissions/detail/2214375957/)
