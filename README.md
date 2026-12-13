@@ -2,6 +2,11 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-13
+- [238. Product of Array Except Self (Medium)](https://leetcode.com/problems/product-of-array-except-self/) — Accepted 25/25, 18 ms — [solution](2026-12-13/238-product-of-array-except-self.py) | [submission](https://leetcode.com/submissions/detail/2215868243/)
+- [49. Group Anagrams (Medium)](https://leetcode.com/problems/group-anagrams/) — Accepted 130/130, 10 ms — [solution](2026-12-13/49-group-anagrams.py) | [submission](https://leetcode.com/submissions/detail/2215870274/)
+- Daily 1844. Replace All Digits with Characters (Easy) — Cloudflare-blocked on submit (3 attempts), solution tested locally; 2 extra Mediums solved instead so streak stays 2/day.
+
 ## 2026-12-12
 - [3732. Maximum Product of Three Elements After One Replacement (Medium)](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) — Accepted 821/821, 36 ms — [solution](2026-12-12/3732-maximum-product-of-three-elements-after-one-replacement.py) | [submission](https://leetcode.com/submissions/detail/2215108899/)
 - [1768. Merge Strings Alternately (Easy)](https://leetcode.com/problems/merge-strings-alternately/) — Accepted 108/108, 45 ms — [solution](2026-12-12/1768-merge-strings-alternately.py) | [submission](https://leetcode.com/submissions/detail/2215109115/)
