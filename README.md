@@ -2,6 +2,18 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-19
+- [3872. Longest Arithmetic Sequence After Changing At Most One Element (Medium)](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) — Accepted 911/911 (backlog, solved 2026-12-17) — [solution](2026-12-19/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py) | [submission](https://leetcode.com/submissions/detail/2220208438/)
+- [16. 3Sum Closest (Medium)](https://leetcode.com/problems/3sum-closest/) — Accepted 110/110 (backlog, solved 2026-12-17) — [solution](2026-12-19/16-3sum-closest.py) | [submission](https://leetcode.com/submissions/detail/2220209004/)
+
+## 2026-12-18
+- [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element (Medium)](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) — Accepted 579/579, 506 ms (backlog, solved 2026-12-16) — [solution](2026-12-18/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py) | [submission](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/submissions/2219560555/)
+- [15. 3Sum (Medium)](https://leetcode.com/problems/3sum/) — Accepted 314/314, 583 ms (backlog, solved 2026-12-16) — [solution](2026-12-18/15-3sum.py) | [submission](https://leetcode.com/problems/3sum/submissions/2219560892/)
+
+## 2026-12-15
+- [1992. Find All Groups of Farmland (Medium)](https://leetcode.com/problems/find-all-groups-of-farmland/) — Accepted on 2026-12-17 — [solution](2026-12-15/1992-find-all-groups-of-farmland.py)
+- [11. Container With Most Water (Medium)](https://leetcode.com/problems/container-with-most-water/) — Accepted on 2026-12-17 — [solution](2026-12-15/11-container-with-most-water.py)
+
 ## 2026-12-14
 - [155. Min Stack (Medium)](https://leetcode.com/problems/min-stack/) — Accepted 46/46, 294 ms — [solution](2026-12-14/155-min-stack.py) | [submission](https://leetcode.com/submissions/detail/2216533557/)
 - [150. Evaluate Reverse Polish Notation (Medium)](https://leetcode.com/problems/evaluate-reverse-polish-notation/) — Accepted 24/24, 1 ms — [solution](2026-12-14/150-evaluate-reverse-polish-notation.py) | [submission](https://leetcode.com/submissions/detail/2216534067/)
