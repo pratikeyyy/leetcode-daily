@@ -2,6 +2,14 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-21
+- [17. Letter Combinations of a Phone Number (Medium)](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) — Accepted (submitted twice, backlog, solved 2026-12-19) — [solution](2026-12-21/17-letter-combinations-of-a-phone-number.py) | [submission](https://leetcode.com/problems/letter-combinations-of-a-phone-number/submissions/2221803372/)
+- Daily 1961. Check If String Is a Prefix of Array (Easy) — SKIPPED after 6 blocked submit attempts (API auth_failed + Cloudflare Turnstile login block, max 6 reached); never retry.
+
+## 2026-12-20
+- [3500. Minimum Cost to Divide Array Into Subarrays (Hard)](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) — Accepted 759/759 (submitted twice, backlog, solved 2026-12-18) — [solution](2026-12-20/3500-minimum-cost-to-divide-array-into-subarrays.py) | [submission](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/submissions/2220957618/)
+- [18. 4Sum (Medium)](https://leetcode.com/problems/4sum/) — Accepted 295/295 (submitted twice, backlog, solved 2026-12-18) — [solution](2026-12-20/18-4sum.py) | [submission](https://leetcode.com/problems/4sum/submissions/2220958254/)
+
 ## 2026-12-19
 - [3872. Longest Arithmetic Sequence After Changing At Most One Element (Medium)](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) — Accepted 911/911 (backlog, solved 2026-12-17) — [solution](2026-12-19/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py) | [submission](https://leetcode.com/submissions/detail/2220208438/)
 - [16. 3Sum Closest (Medium)](https://leetcode.com/problems/3sum-closest/) — Accepted 110/110 (backlog, solved 2026-12-17) — [solution](2026-12-19/16-3sum-closest.py) | [submission](https://leetcode.com/submissions/detail/2220209004/)
