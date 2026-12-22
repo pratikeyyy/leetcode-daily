@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-23
+- [2060. Check if an Original String Exists Given Two Encoded Strings (Hard)](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) — Accepted 215/215 (submitted twice) — [solution](2026-12-23/2060-check-if-an-original-string-exists-given-two-encoded-strings.py) | [submission](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/submissions/2222886041/)
+- [22. Generate Parentheses (Medium)](https://leetcode.com/problems/generate-parentheses/) — Accepted 8/8 (submitted twice) — [solution](2026-12-23/22-generate-parentheses.py) | [submission](https://leetcode.com/problems/generate-parentheses/submissions/2222886397/)
+
 ## 2026-12-22
 - [2104. Sum of Subarray Ranges (Medium)](https://leetcode.com/problems/sum-of-subarray-ranges/) — Accepted 71/71 (submitted twice) — [solution](2026-12-22/2104-sum-of-subarray-ranges.py) | [submission](https://leetcode.com/problems/sum-of-subarray-ranges/submissions/2222217478/)
 - [19. Remove Nth Node From End of List (Medium)](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) — Accepted 208/208 (submitted twice) — [solution](2026-12-22/19-remove-nth-node-from-end-of-list.py) | [submission](https://leetcode.com/problems/remove-nth-node-from-end-of-list/submissions/2222217686/)
