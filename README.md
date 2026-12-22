@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-22
+- [2104. Sum of Subarray Ranges (Medium)](https://leetcode.com/problems/sum-of-subarray-ranges/) — Accepted 71/71 (submitted twice) — [solution](2026-12-22/2104-sum-of-subarray-ranges.py) | [submission](https://leetcode.com/problems/sum-of-subarray-ranges/submissions/2222217478/)
+- [19. Remove Nth Node From End of List (Medium)](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) — Accepted 208/208 (submitted twice) — [solution](2026-12-22/19-remove-nth-node-from-end-of-list.py) | [submission](https://leetcode.com/problems/remove-nth-node-from-end-of-list/submissions/2222217686/)
+
 ## 2026-12-21
 - [17. Letter Combinations of a Phone Number (Medium)](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) — Accepted (submitted twice, backlog, solved 2026-12-19) — [solution](2026-12-21/17-letter-combinations-of-a-phone-number.py) | [submission](https://leetcode.com/problems/letter-combinations-of-a-phone-number/submissions/2221803372/)
 - Daily 1961. Check If String Is a Prefix of Array (Easy) — SKIPPED after 6 blocked submit attempts (API auth_failed + Cloudflare Turnstile login block, max 6 reached); never retry.
