@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-24
+- [3545. Minimum Deletions for At Most K Distinct Characters (Easy)](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) — Accepted 936/936 (submitted twice) — [solution](2026-12-24/3545-minimum-deletions-for-at-most-k-distinct-characters.py) | [submission](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/submissions/2223581285/)
+- [24. Swap Nodes in Pairs (Medium)](https://leetcode.com/problems/swap-nodes-in-pairs/) — Accepted 55/55 (submitted twice) — [solution](2026-12-24/24-swap-nodes-in-pairs.py) | [submission](https://leetcode.com/problems/swap-nodes-in-pairs/submissions/2223581508/)
+
 ## 2026-12-23
 - [2060. Check if an Original String Exists Given Two Encoded Strings (Hard)](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) — Accepted 215/215 (submitted twice) — [solution](2026-12-23/2060-check-if-an-original-string-exists-given-two-encoded-strings.py) | [submission](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/submissions/2222886041/)
 - [22. Generate Parentheses (Medium)](https://leetcode.com/problems/generate-parentheses/) — Accepted 8/8 (submitted twice) — [solution](2026-12-23/22-generate-parentheses.py) | [submission](https://leetcode.com/problems/generate-parentheses/submissions/2222886397/)
