@@ -2,9 +2,10 @@
 # https://leetcode.com/problems/swap-nodes-in-pairs/
 # Difficulty: Medium | Date: 2026-12-22 (extra problem; next classic
 #   in sequence after 19/22)
-# Result: NOT SUBMITTED yet — queued behind 2104 + 19 (22 Dec) and
-#   2060 + 22 (23 Dec), oldest queued first, max 2/day. Queued for 24 Dec 2026.
-# Submission: (filled after submission)
+# Result: Accepted 55/55 on 2026-12-24 (submitted twice; queued
+#   from 22 Dec, 2/day cap). Solved count 89 with 3545.
+# Submission: https://leetcode.com/problems/swap-nodes-in-pairs/submissions/2223581542/
+#   (first Accepted submission 2223581508)
 
 # Definition for singly-linked list (provided by LeetCode).
 # class ListNode:
