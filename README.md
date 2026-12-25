@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-25
+- [2262. Total Appeal of A String (Hard)](https://leetcode.com/problems/total-appeal-of-a-string/) — Accepted 77/77, 97 ms — [solution](2026-12-25/2262-total-appeal-of-a-string.py) | [submission](https://leetcode.com/problems/total-appeal-of-a-string/submissions/2224233164/)
+- [23. Merge k Sorted Lists (Hard)](https://leetcode.com/problems/merge-k-sorted-lists/) — Accepted 135/135, 9 ms — [solution](2026-12-25/23-merge-k-sorted-lists.py) | [submission](https://leetcode.com/problems/merge-k-sorted-lists/submissions/2224233319/)
+
 ## 2026-12-24
 - [3545. Minimum Deletions for At Most K Distinct Characters (Easy)](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) — Accepted 936/936 (submitted twice) — [solution](2026-12-24/3545-minimum-deletions-for-at-most-k-distinct-characters.py) | [submission](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/submissions/2223581285/)
 - [24. Swap Nodes in Pairs (Medium)](https://leetcode.com/problems/swap-nodes-in-pairs/) — Accepted 55/55 (submitted twice) — [solution](2026-12-24/24-swap-nodes-in-pairs.py) | [submission](https://leetcode.com/problems/swap-nodes-in-pairs/submissions/2223581508/)
