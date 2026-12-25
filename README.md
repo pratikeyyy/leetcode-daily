@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-26
+- [319. Bulb Switcher (Medium)](https://leetcode.com/problems/bulb-switcher/) — Accepted 35/35, 0 ms — [solution](2026-12-26/319-bulb-switcher.py) | [submission](https://leetcode.com/problems/bulb-switcher/submissions/2224800159/)
+- [25. Reverse Nodes in k-Group (Hard)](https://leetcode.com/problems/reverse-nodes-in-k-group/) — Accepted 62/62, 1 ms — [solution](2026-12-26/25-reverse-nodes-in-k-group.py) | [submission](https://leetcode.com/problems/reverse-nodes-in-k-group/submissions/2224800304/)
+
 ## 2026-12-25
 - [2262. Total Appeal of A String (Hard)](https://leetcode.com/problems/total-appeal-of-a-string/) — Accepted 77/77, 97 ms — [solution](2026-12-25/2262-total-appeal-of-a-string.py) | [submission](https://leetcode.com/problems/total-appeal-of-a-string/submissions/2224233164/)
 - [23. Merge k Sorted Lists (Hard)](https://leetcode.com/problems/merge-k-sorted-lists/) — Accepted 135/135, 9 ms — [solution](2026-12-25/23-merge-k-sorted-lists.py) | [submission](https://leetcode.com/problems/merge-k-sorted-lists/submissions/2224233319/)
