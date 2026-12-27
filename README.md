@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-27
+- [672. Bulb Switcher II (Medium)](https://leetcode.com/problems/bulb-switcher-ii/) — Accepted 80/80, 8 ms — [solution](2026-12-27/672-bulb-switcher-ii.py) | [submission](https://leetcode.com/problems/bulb-switcher-ii/submissions/2225441331/)
+- [27. Remove Element (Easy)](https://leetcode.com/problems/remove-element/) — Accepted 116/116, 0 ms — [solution](2026-12-27/27-remove-element.py) | [submission](https://leetcode.com/problems/remove-element/submissions/2225441486/)
+
 ## 2026-12-26
 - [319. Bulb Switcher (Medium)](https://leetcode.com/problems/bulb-switcher/) — Accepted 35/35, 0 ms — [solution](2026-12-26/319-bulb-switcher.py) | [submission](https://leetcode.com/problems/bulb-switcher/submissions/2224800159/)
 - [25. Reverse Nodes in k-Group (Hard)](https://leetcode.com/problems/reverse-nodes-in-k-group/) — Accepted 62/62, 1 ms — [solution](2026-12-26/25-reverse-nodes-in-k-group.py) | [submission](https://leetcode.com/problems/reverse-nodes-in-k-group/submissions/2224800304/)
