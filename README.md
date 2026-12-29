@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-29
+- [3894. Traffic Signal Color (Easy)](https://leetcode.com/problems/traffic-signal-color/) — Accepted 999/999, 1 ms — [solution](2026-12-29/3894-traffic-signal-color.py) | [submission](https://leetcode.com/problems/traffic-signal-color/submissions/2226949615/)
+- [29. Divide Two Integers (Medium)](https://leetcode.com/problems/divide-two-integers/) — Accepted 994/994, 0 ms — [solution](2026-12-29/29-divide-two-integers.py) | [submission](https://leetcode.com/problems/divide-two-integers/submissions/2226949773/)
+
 ## 2026-12-28
 - [3842. Toggle Light Bulbs (Easy)](https://leetcode.com/problems/toggle-light-bulbs/) — Accepted 1000/1000, 1 ms — [solution](2026-12-28/3842-toggle-light-bulbs.py) | [submission](https://leetcode.com/problems/toggle-light-bulbs/submissions/2226196954/)
 - [28. Find the Index of the First Occurrence in a String (Easy)](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) — Accepted 88/88, 2 ms — [solution](2026-12-28/28-find-the-index-of-the-first-occurrence-in-a-string.py) | [submission](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/submissions/2226197066/)
