@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-30
+- [3964. Minimum Lights to Illuminate a Road (Medium)](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) — Accepted 999/999, 266 ms — [solution](2026-12-30/3964-minimum-lights-to-illuminate-a-road.py) | [submission](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/submissions/2227710833/)
+- [30. Substring with Concatenation of All Words (Hard)](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) — Accepted 183/183, 28 ms — [solution](2026-12-30/30-substring-with-concatenation-of-all-words.py) | [submission](https://leetcode.com/problems/substring-with-concatenation-of-all-words/submissions/2227711022/)
+
 ## 2026-12-29
 - [3894. Traffic Signal Color (Easy)](https://leetcode.com/problems/traffic-signal-color/) — Accepted 999/999, 1 ms — [solution](2026-12-29/3894-traffic-signal-color.py) | [submission](https://leetcode.com/problems/traffic-signal-color/submissions/2226949615/)
 - [29. Divide Two Integers (Medium)](https://leetcode.com/problems/divide-two-integers/) — Accepted 994/994, 0 ms — [solution](2026-12-29/29-divide-two-integers.py) | [submission](https://leetcode.com/problems/divide-two-integers/submissions/2226949773/)
