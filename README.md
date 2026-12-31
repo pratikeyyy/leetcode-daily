@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2027-01-01
+- [1791. Find Center of Star Graph (Easy)](https://leetcode.com/problems/find-center-of-star-graph/) — Accepted 61/61, 0 ms — [solution](2027-01-01/1791-find-center-of-star-graph.py) | [submission](https://leetcode.com/problems/find-center-of-star-graph/submissions/2229103964/)
+- [32. Longest Valid Parentheses (Hard)](https://leetcode.com/problems/longest-valid-parentheses/) — Accepted 237/237, 12 ms — [solution](2027-01-01/32-longest-valid-parentheses.py) | [submission](https://leetcode.com/problems/longest-valid-parentheses/submissions/2229104111/)
+
 ## 2026-12-31
 - [2053. Kth Distinct String in an Array (Easy)](https://leetcode.com/problems/kth-distinct-string-in-an-array/) — Accepted 66/66, 0 ms — [solution](2026-12-31/2053-kth-distinct-string-in-an-array.py) | [submission](https://leetcode.com/problems/kth-distinct-string-in-an-array/submissions/2228451257/)
 - [31. Next Permutation (Medium)](https://leetcode.com/problems/next-permutation/) — Accepted 268/268, 0 ms — [solution](2026-12-31/31-next-permutation.py) | [submission](https://leetcode.com/problems/next-permutation/submissions/2228451697/)
