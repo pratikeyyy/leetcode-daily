@@ -2,6 +2,10 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2026-12-31
+- [2053. Kth Distinct String in an Array (Easy)](https://leetcode.com/problems/kth-distinct-string-in-an-array/) — Accepted 66/66, 0 ms — [solution](2026-12-31/2053-kth-distinct-string-in-an-array.py) | [submission](https://leetcode.com/problems/kth-distinct-string-in-an-array/submissions/2228451257/)
+- [31. Next Permutation (Medium)](https://leetcode.com/problems/next-permutation/) — Accepted 268/268, 0 ms — [solution](2026-12-31/31-next-permutation.py) | [submission](https://leetcode.com/problems/next-permutation/submissions/2228451697/)
+
 ## 2026-12-30
 - [3964. Minimum Lights to Illuminate a Road (Medium)](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) — Accepted 999/999, 266 ms — [solution](2026-12-30/3964-minimum-lights-to-illuminate-a-road.py) | [submission](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/submissions/2227710833/)
 - [30. Substring with Concatenation of All Words (Hard)](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) — Accepted 183/183, 28 ms — [solution](2026-12-30/30-substring-with-concatenation-of-all-words.py) | [submission](https://leetcode.com/problems/substring-with-concatenation-of-all-words/submissions/2227711022/)
