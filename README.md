@@ -2,6 +2,9 @@
 
 Daily LeetCode solutions in Python by [pratikey](https://leetcode.com/u/pratikey/) — solved and submitted daily on LeetCode, then pushed here.
 
+## 2027-01-02
+- [278. First Bad Version (Easy)](https://leetcode.com/problems/first-bad-version/) — Accepted 24/24, 44 ms — [solution](2027-01-02/278-first-bad-version.py) | [submission](https://leetcode.com/problems/first-bad-version/submissions/2229787987/)
+
 ## 2027-01-01
 - [1791. Find Center of Star Graph (Easy)](https://leetcode.com/problems/find-center-of-star-graph/) — Accepted 61/61, 0 ms — [solution](2027-01-01/1791-find-center-of-star-graph.py) | [submission](https://leetcode.com/problems/find-center-of-star-graph/submissions/2229103964/)
 - [32. Longest Valid Parentheses (Hard)](https://leetcode.com/problems/longest-valid-parentheses/) — Accepted 237/237, 12 ms — [solution](2027-01-01/32-longest-valid-parentheses.py) | [submission](https://leetcode.com/problems/longest-valid-parentheses/submissions/2229104111/)
